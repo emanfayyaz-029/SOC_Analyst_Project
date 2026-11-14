@@ -1,0 +1,9 @@
+# Runtime dependencies for SOC_app.py
+# (developed and tested with: streamlit 1.66, google-genai 2.33, pandas 3.0, Python 3.12)
+streamlit>=1.40,<2
+pandas>=2.0,<4
+google-genai>=1.0,<3
+python-dotenv>=1.0,<2
+requests>=2.31,<3
+markdown>=3.5,<4
+reportlab>=4.0,<5
